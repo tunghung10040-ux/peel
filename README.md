@@ -5,6 +5,8 @@
 
 📥 **[Tải về phiên bản mới nhất / Download Latest (Peel_0.7.2_x64-setup.exe)](https://github.com)**
 
+https://github.com/user-attachments/assets/1a75dfd9-5a33-40db-bd03-286ad3a5c419
+
 ---
 
 ### Giới thiệu / Overview
