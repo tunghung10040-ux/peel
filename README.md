@@ -1,28 +1,76 @@
-Peel
-Tách nền ảnh bằng AI ngay trên máy tính, không cần tài khoản, không tải ảnh lên mạng.
-AI-powered background removal locally on your PC—no account required, zero image uploads.
+# Peel
 
-📥 Tải về phiên bản mới nhất / Download Latest (Peel_0.7.2_x64-setup.exe)
+Tách nền ảnh bằng AI, xử lý ngay trên máy tính của bạn.  
+Remove image backgrounds with AI, processed right on your computer.
 
-Peel-ezgif com-resize
-Giới thiệu / Overview
-Peel giúp xóa nền ảnh trên Windows 10/11 (64-bit) chỉ trong vài bước: thả ảnh vào, AI tự động tách chủ thể, tinh chỉnh chi tiết bằng cọ hoặc vùng chọn tự do rồi lưu lại. Hoạt động hoàn toàn offline sau lần đầu tải model AI.
+🌐 Ngôn ngữ / Language: [Tiếng Việt](#tiếng-việt) | [English](#english)
 
-Peel removes image backgrounds on Windows 10/11 (64-bit) in seconds: drop an image, let AI isolate the subject, refine details if needed, and save. Works 100% offline after the initial AI model download.
+📥 **[Tải về phiên bản mới nhất / Download Latest](https://github.com/tunghung10040-ux/peel/releases/latest)**
 
-Tính năng nổi bật / Key Features
-Tách nền AI đa mô hình / Multi-model AI: Tùy chọn từ Silueta (nhẹ, nhanh) đến BiRefNet (tách chi tiết tóc và viền sắc nét).
-Chỉnh sửa thủ công / Manual refinement: Cọ Xóa/Khôi phục (Erase & Restore) và công cụ khoanh vùng tự do (Lasso).
-Hậu kỳ & Hiệu ứng / Background & Effects: Nền trong suốt, màu đơn sắc, gradient, ảnh nền tùy chọn, làm mờ phông, đổ bóng, viền sticker, cắt/xoay và phóng to ảnh AI Upscale (2×, 4×).
-Tiện lợi / Workflow: Xử lý hàng loạt (Batch) và tích hợp menu chuột phải "Remove background with Peel".
-Hướng dẫn sử dụng / How to Use
-Cài đặt & Tải model / Setup: Chạy Peel_0.7.2_x64-setup.exe. Mở Peel, chọn model AI mong muốn rồi bấm Download (chỉ cần mạng ở lần đầu này).
-Mở ảnh / Open image: Kéo thả ảnh vào ứng dụng, bấm Choose an image hoặc dán từ clipboard (Ctrl+V).
-Tinh chỉnh / Refine: Bấm Erase & Restore để dùng cọ xóa/khôi phục hoặc Lasso để khoanh vùng (nhớ bấm Apply để áp dụng nét cọ).
-Đổi nền & Xuất ảnh / Export: Tùy chỉnh nền trong mục Background, cắt xoay ở Crop & Rotate, sau đó bấm Save (Ctrl+S) để lưu hoặc Copy để dán sang ứng dụng khác.
-Phím tắt & Lưu ý / Shortcuts & Notes
-Phím tắt / Shortcuts: Ctrl+V (Dán ảnh), Ctrl+S (Lưu), Ctrl+Z / Ctrl+Y (Hoàn tác / Làm lại), [ và ] (Đổi cỡ cọ), Space + kéo (Di chuyển vùng nhìn khi phóng to).
-Lưu nền trong suốt / Transparent background: Chọn nền trong suốt và lưu dưới định dạng PNG hoặc WebP.
-Yêu cầu hệ thống / Requirements: Windows 10/11 64-bit (cần có sẵn Microsoft Edge WebView2).
-Ghi công & Bản quyền / Credits & License
-Phát triển bởi Bokkie dựa trên dự án mã nguồn mở unbagrnd của tác giả zidniryi (https://github.com) theo giấy phép MIT License.
+<!-- Kéo ảnh chụp giao diện vào đây / Drop a screenshot here -->
+
+---
+
+## Tiếng Việt
+
+### Giới thiệu
+Peel xóa nền ảnh bằng AI và cho bạn chỉnh lại ngay trong một ứng dụng. Chỉ cần kéo thả, dán hoặc chuột phải vào ảnh. Ảnh được xử lý trên máy tính Windows 10/11 (64-bit), không tải lên mạng.
+
+### Tính năng nổi bật
+* Tách nền bằng AI: Nhiều model để chọn theo tốc độ hoặc độ chính xác.
+* Chỉnh tay: Cọ xóa, cọ khôi phục và khoanh vùng tự do.
+* Phông nền & Hiệu ứng: Màu, gradient, ảnh nền, làm mờ phông, đổ bóng, viền sticker.
+* Cắt & Đổi kích thước: Cắt theo khung, xoay tùy ý, phóng to đến 8K và so sánh trước/sau.
+* Xử lý hàng loạt: Tách nền nhiều ảnh cùng lúc.
+* Giao diện & Cập nhật: Sáng/Tối, giao diện tiếng Anh, form phản hồi Việt/Anh, tự kiểm tra bản mới.
+
+### Hướng dẫn sử dụng
+1. Cài đặt: Tải và chạy Peel_1.0.0_x64-setup.exe. Nếu Windows SmartScreen hiện cảnh báo, bấm More info -> Run anyway.
+2. Tải model: Mở Peel, chọn model rồi bấm Download (chỉ lần đầu).
+3. Tách nền: Kéo thả ảnh, dán bằng Ctrl+V, hoặc chuột phải vào ảnh → **Remove background with Peel** *(trên Windows 11, bấm Show more options trước)*.
+4. Chỉnh sửa: Dùng Erase & Restore, Background hoặc Crop & Rotate nếu cần.
+5. Xuất ảnh: Bấm Save để lưu hoặc Copy để dán sang ứng dụng khác.
+
+### Lưu ý & Câu hỏi thường gặp
+* Quyền riêng tư: Ảnh không được tải lên mạng. Mạng chỉ dùng để tải model, kiểm tra cập nhật và gửi phản hồi khi bạn bấm Gửi (kèm ảnh bạn tự đính kèm).
+* Không có mạng? Vẫn tách nền được sau khi đã tải model.
+* Kết quả chưa đẹp? Thử model khác hoặc sửa bằng Erase & Restore.
+
+### 🛠️ Công cụ trực tuyến miễn phí khác
+Khám phá thêm bộ công cụ tiện ích web hoàn toàn miễn phí tại **[Bokkie Tools](https://tools.bokkie.workers.dev/#/)**.
+
+### Ghi công & Bản quyền
+Phát triển bởi Bokkie dựa trên dự án mã nguồn mở [unbagrnd](https://github.com/zidniryi/unbagrnd) của tác giả zidniryi theo giấy phép [MIT License](LICENSE).
+
+---
+
+## English
+
+### Overview
+Peel removes image backgrounds with AI and lets you fine-tune the result in one app. Drag and drop, paste, or right-click an image. Images are processed locally on Windows 10/11 (64-bit) and are not uploaded.
+
+### Key Features
+* AI background removal: Several models to trade off speed and accuracy.
+* Manual touch-up: Erase brush, restore brush, and freeform lasso.
+* Backgrounds & Effects: Colors, gradients, custom images, background blur, drop shadow, sticker outline.
+* Crop & Resize: Crop frame, free rotation, upscale up to 8K with before/after comparison.
+* Batch processing: Remove backgrounds from many images at once.
+* UI & Updates: Light/Dark themes, English interface, Vietnamese/English feedback form, automatic update checks.
+
+### How to Use
+1. Install: Download and run Peel_1.0.0_x64-setup.exe. If Windows SmartScreen warns you, click More info -> Run anyway.
+2. Get a model: Open Peel, choose a model, and click Download (first time only).
+3. Remove the background: Drag and drop an image, paste with Ctrl+V, or right-click it → **Remove background with Peel** *(on Windows 11, click Show more options first)*.
+4. Edit: Use Erase & Restore, Background, or Crop & Rotate as needed.
+5. Export: Click Save, or Copy to paste into another app.
+
+### Notes & FAQ
+* Privacy: Images are not uploaded. The internet is used to download models, check for updates, and send feedback when you click Send (including any images you attach).
+* Offline? Background removal works once a model is downloaded.
+* Imperfect result? Try another model or fix it with Erase & Restore.
+
+### 🛠️ More Free Online Tools
+Explore more free web utilities at **[Bokkie Tools](https://tools.bokkie.workers.dev/#/)**.
+
+### Credits & License
+Developed by Bokkie, based on the open-source project [unbagrnd](https://github.com/zidniryi/unbagrnd) by zidniryi under the [MIT License](LICENSE).
