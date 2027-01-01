@@ -1,0 +1,44 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Peel",
+  "mainBinaryName": "Peel",
+  "version": "1.0.0",
+  "identifier": "com.kd.peel",
+  "build": {
+    "frontendDist": "../src"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "title": "Peel — background remover",
+        "width": 1040,
+        "height": 720,
+        "minWidth": 760,
+        "minHeight": 560
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' ipc: http://ipc.localhost https://api.github.com"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "category": "Utility",
+    "shortDescription": "Remove image backgrounds locally, on-device.",
+    "longDescription": "Peel removes the background from images entirely on your device. No cloud API, no account, no telemetry, no internet required after the one-time model download.",
+    "windows": {
+      "nsis": {
+        "installerHooks": "peel-hooks.nsh"
+      }
+    }
+  }
+}
