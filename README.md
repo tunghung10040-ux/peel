@@ -8,7 +8,7 @@ Remove image backgrounds with AI, processed right on your computer.
 📥 **[Tải về phiên bản mới nhất / Download Latest](https://github.com/tunghung10040-ux/peel/releases/latest)**
 
 <!-- Kéo ảnh chụp giao diện vào đây / Drop a screenshot here -->
-<img width="800" height="340" alt="lens" src="https://github.com/user-attachments/assets/6f50b9f7-b840-41fc-8a5c-8883a7cf28fa" />
+<img width="480" height="261" alt="peel" src="https://github.com/user-attachments/assets/3ea145f8-94a0-491b-95f4-717bc88dd93b" />
 
 ---
 
